@@ -7,5 +7,5 @@ Reviewers <br> When to contact : Are substantive revisions needed before peer re
 Reviewers <br> Who to contact : As part of our commitment to diversity, we encourage you to make a sufficient effort to invite reviewers who are distinct from you either by gender, nationality, race, age, or academic background : We created two short videos which may be useful (links below).
 ```
 
-Finding Peer Reviewers for Technical Tutorials (5:06)  
-Approaching Peer Reviewers for Technical Tutorials (9:06)
+[Finding Peer Reviewers for Technical Tutorials](https://youtu.be/jp0yCePvX-k) (5:06)  
+[Approaching Peer Reviewers for Technical Tutorials](https://youtu.be/lNxuXd12jsA) (9:06)
