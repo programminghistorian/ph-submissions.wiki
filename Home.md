@@ -1,5 +1,5 @@
 ## Editorial Guidelines
-[Editorial workflow overview of phases](https://github.com/programminghistorian/ph-submissions/wiki/Editorial-workflow-overview-of-phases)  
+[Editorial workflow : Overview of phases](https://github.com/programminghistorian/ph-submissions/wiki/Editorial-workflow-overview-of-phases)  
 [Phase 0 Proposal](https://github.com/programminghistorian/ph-submissions/wiki/Phase-0-Proposal)  
 [Phase 1 Submission](https://github.com/programminghistorian/ph-submissions/wiki/Phase-1-Submission)  
 [Phase 2 Initial Edit](https://github.com/programminghistorian/ph-submissions/wiki/Phase-2-Initial-Edit)  
