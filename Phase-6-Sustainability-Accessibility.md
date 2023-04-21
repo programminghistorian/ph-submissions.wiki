@@ -1,6 +1,14 @@
 ```mermaid
 timeline
-Section Phase 6 <br> Sustainability <br> Accessibility
+Title Phase 6 Sustainability + Accessibility
+Section Overview
+Who's responsible? : Publishing Manager
+Expected timeframe? : 21 days
+```
+
+```mermaid
+timeline
+Section Process
 About: In this Phase, our Publishing Manager will coordinate a series of tasks and checks to ensure the sustainability and accessibility of the lesson.
 Copyedit <br> (original lessons only) : Check for clarity, readability, typing mistakes and grammatical errors
 Typesetting, metadata + YAML : Review of the lesson’s layout and structure
