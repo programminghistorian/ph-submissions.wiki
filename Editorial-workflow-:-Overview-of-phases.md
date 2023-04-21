@@ -13,63 +13,55 @@ timeline
 ```mermaid
 timeline
 Section Phase 0 <br> Proposal
-
-Circulate for feedback : Reply to Author + Define Revisions : Reply to Author + Reject
-Invite Submission + Assign Editor 
+Who's responsible? : Managing Editor
+Expected timeframe? : 14 days feedback : 90 days submission
 ```
 
 ```mermaid
 timeline
 Section Phase 1 <br> Submission
-New Materials 
-New Issue
+Who's responsible? : Publishing Manager
+Expected timeframe? : 7 days
 ```
 
 ```mermaid
 timeline
 Section Phase 2 <br> Initial Edit
-Editorial Considerations : Usability Sustainability Accessibility Inclusivity : Difficulty Matrix
-First-round Feedback : Define Revisions or Reject
+Who's responsible? : Editor
+Expected timeframe? : 30 days
 ```
 
 ```mermaid
 timeline
 Section Phase 3 <br> Revision 1
-Revise 
-Respond
-Reviewers
+Who's responsible? : Author + Editor
+Expected timeframe? : 30 days
 ```
 
 ```mermaid
 timeline
 Section Phase 4 <br> Open Peer Review
-Launch
-Develop
-Summarise + Support
+Who's responsible? : Reviewers + Editor
+Expected timeframe? : 60 days
 ```
 
 ```mermaid
 timeline
 Section Phase 5 <br> Revision 2
-Revise 
-Respond
+Who's responsible? : Author + Editor
+Expected timeframe? : 30 days
 ```
 
 ```mermaid
 timeline
-Section Phase 6 <br> Sustainability <br> Accessibility
-Copyedit (original lessons only)
-Typesetting, metadata + YAML
-Archival hyperlinks
-Copyright
-DOI
+Section Phase 6 <br> Sustainability + Accessibility
+Who's responsible? : Publishing Manager
+Expected timeframe? : 21 days
 ```
 
 ```mermaid
 timeline
 Section Phase 7 <br> Publication
-Managing Editors' Review
-Move Files
-Activate Promotion
+Who's responsible? : Managing Editor
+Expected timeframe? : 14 days
 ```
-
