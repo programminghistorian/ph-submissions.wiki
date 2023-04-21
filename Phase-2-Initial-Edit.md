@@ -1,8 +1,16 @@
 ```mermaid
 timeline
-Section Phase 2 <br> Initial Edit
-Editorial Considerations : An editor's role in the Initial Edit Phase is helping the author(s) to shape their lesson so that it is ready for peer review. : Read for <br> Usability Sustainability Accessibility Inclusivity
-First-round Feedback : You can read the lesson in your web browser (via the live preview) or in your favourite text editor. : Define Revisions or Reject
+Title Phase 2 Initial Edit
+Section Overview
+Who's responsible? : Editor
+Expected timeframe? : 30 days
+```
+
+```mermaid
+timeline
+Section Process
+Read : Read for <br> Usability Sustainability Accessibility Inclusivity : Consider Difficulty
+Feedback : Post your feedback as a comment in the Issue : Anchor your comments to particular sections or paragraph numbers (found at the right edge of the text in the lesson's live preview) : Define Revisions or Reject
 ```
 
 ```mermaid
