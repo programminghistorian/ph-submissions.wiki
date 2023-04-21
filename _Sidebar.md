@@ -1,5 +1,5 @@
 Editorial Guidelines
-- [[Editorial workflow : Overview of phases]]
+- [[Overview of Editorial workflow]]
 - [[Phase 0 Proposal]]
 - [[Phase 1 Submission]]
 - [[Phase 2 Initial Edit]]
