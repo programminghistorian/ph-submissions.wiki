@@ -28,9 +28,8 @@ New Issue
 ```mermaid
 timeline
 Section Phase 2 <br> Initial Edit
-Editorial Considerations 
+Editorial Considerations : Usability Sustainability Accessibility Inclusivity : Difficulty Matrix
 First-round Feedback : Define Revisions or Reject
-Identify + Contact Peer Reviewers
 ```
 
 ```mermaid
@@ -38,6 +37,7 @@ timeline
 Section Phase 3 <br> Revision 1
 Revise 
 Respond
+Reviewers
 ```
 
 ```mermaid
@@ -45,7 +45,7 @@ timeline
 Section Phase 4 <br> Open Peer Review
 Launch
 Develop
-Summarise
+Summarise + Support
 ```
 
 ```mermaid
