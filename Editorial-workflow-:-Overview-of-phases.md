@@ -1,6 +1,5 @@
 ```mermaid
 timeline
-        title Overview 
         section Phase 0 <br> Proposal
         section Phase 1 <br> Submission
         section Phase 2 <br> Initial Edit
