@@ -13,6 +13,7 @@ timeline
 ```mermaid
 timeline
 Section Phase 0 <br> Proposal
+
 Circulate for feedback : Reply to Author + Define Revisions : Reply to Author + Reject
 Invite Submission + Assign Editor 
 ```
