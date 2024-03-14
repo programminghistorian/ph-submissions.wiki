@@ -1,3 +1,15 @@
+---
+
+Contents of this page:
+- [Overview](#overview)
+- [Process](#process)
+- [Editorial Considerations](#editorial-considerations)
+- [Difficulty Matrix](#difficulty-matrix)
+
+---
+
+
+## Overview
 ```mermaid
 timeline
 Title Phase 2 Initial Edit
@@ -6,12 +18,14 @@ Who's responsible? : Editor
 Expected timeframe? : 30 days
 ```
 
+## Process
 ```mermaid
 timeline
 Section Process
 Read : Read for <br> Usability Sustainability Accessibility Inclusivity : Consider Difficulty
 Feedback : Post your feedback as a comment in the Issue : Anchor your comments to particular sections or paragraph numbers (found at the right edge of the text in the lesson's live preview) : Define Revisions or Reject
 ```
+## Editorial Considerations
 
 ```mermaid
 timeline
@@ -21,6 +35,8 @@ Sustainability : Sustainable lessons cite software versions, specify technical d
 Accessibility : Accessible lessons caption images concisely, describe visuals with detailed alt-text : Provide cut and pasteable code, rather than showing it in screenshots : Keep accessibility in mind when choosing data, case studies, and software : Comply with our difficulty matrix to specify prerequisite knowledge, define technical terms, rate the complexity of install and set-up, include, outline, or reference trouble-shooting steps, and state where and how knowledge beyond the lesson's scope can be learned.
 Inclusivity : Inclusive lessons use open formats, open programming languages and open-source software : Consider implicit bias of algorithms and tools : Identify multilingual external resources and software documentation wherever possible : Are explicit if recommending learning content that is not available in the lesson's native language.
 ```
+
+## Difficulty Matrix
 
 ```mermaid
 timeline
