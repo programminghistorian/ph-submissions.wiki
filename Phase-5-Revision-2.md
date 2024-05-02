@@ -3,7 +3,7 @@ timeline
 Title Phase 5 Revision 2
 Section Overview
 Who's responsible? : Author + Editor
-Expected timeframe? : 60 days
+Expected timeframe? : 30 days
 ```
 
 ```mermaid
