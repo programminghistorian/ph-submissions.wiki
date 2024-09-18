@@ -1,0 +1,1 @@
+This is to keep the mermaid diagrams we developed to illustrate the publishing workflow. They have now been replaced with a tabular structure instead.
