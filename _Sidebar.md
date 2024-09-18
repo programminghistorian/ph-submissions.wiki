@@ -8,3 +8,4 @@ Editorial Guidelines
 - [[Phase 5 Revision 2]]
 - [[Phase 6 Sustainability Accessibility]]
 - [[Phase 7 Publication]]
+- [[Mermaid Diagrams]]
