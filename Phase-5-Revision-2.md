@@ -1,14 +1,3 @@
-```mermaid
-timeline
-Title Phase 5 Revision 2
-Section Overview
-Who's responsible? : Author + Editor
-Expected timeframe? : 30 days
-```
-
-```mermaid
-timeline
-Section Process
-Revise : Negotiate a time frame with the author(s) to finalise their draft — a month is usually sufficient : Ask the author to post a comment in the Issue when their final draft is ready for your review.
-Respond : Re-read the lesson : Be prepared to collaborate with the author through a last round of revisions, supporting them to integrate the agreed feedback. 
-```
+| Who is responsible?                     | Expected timeframe                |   Process & activities               |
+| -------------------------------- | ------------------------------ | ------------------------------  |
+| Author/Translator + Editor | 30 days | <ul><li>Editor + Author/Translator agree a timeframe for the Author/Translator to make the suggested revisions (30 days is usually reasonable).</li><li>Author/Translator revises the lesson.</li><li>Author/Translator posts a comment in the issue to confirm when the revised draft is ready for the Editor’s review.</li><li>Editor re-reads the lesson to confirm that all agreed revisions are complete.</li><li>Managing Editor reads the lesson to confirm if it should be moved onwards to Phase 6.</li></ul>
