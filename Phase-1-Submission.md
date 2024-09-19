@@ -1,13 +1,3 @@
-```mermaid
-timeline
-Title Phase 1 Submission
-Section Overview
-Who's responsible? : Publishing Team
-Expected timeframe? : 7 days
-```
-```mermaid
-timeline
-Section Process
-New Materials : In this Phase, our Publishing Team will receive and upload the new lesson materials. They'll check the Markdown file, and add some key elements of metadata. They'll also check any accompanying images and assets, ensuring each element meets our requirements.
-New Comment : Next, our Publishing Team will add a new comment to the lesson's GitHub Issue. This comment will provide the locations of all key files, as well as a link to a live preview where contributors can read the lesson as the draft progresses.
-```
+| Who is responsible?                     | Expected timeframe                |   Process & activities               |
+| -------------------------------- | ------------------------------ | ------------------------------  |
+| Publishing Team | 7 days | <ul><li>Publishing Team receives and processes submission materials.</li><li>Markdown files are checked, and key elements of metadata are added.</li><li>Figures are resized and renamed according to our requirements and conventions.</li><li>Data assets are checked and processed.</li><li>Publishing Team post a comment to the GitHub issue, providing locations of all key files, as well as a link to a live ‘in browser’ preview, where contributors will be able to read the lesson as the draft progresses. Publishing Team will liaise with Author/Translator to resolve any queries raised during file processing, and to work through any initial adjustments required.</li></ul>
