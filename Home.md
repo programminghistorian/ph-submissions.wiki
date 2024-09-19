@@ -1,4 +1,4 @@
-## Editorial Guidelines
+## Publishing Workflow
 [Overview of Publishing Workflow](https://github.com/programminghistorian/ph-submissions/wiki/Overview-of-Publishing-Workflow)  
 [Phase 0 Proposal](https://github.com/programminghistorian/ph-submissions/wiki/Phase-0-Proposal)  
 [Phase 1 Submission](https://github.com/programminghistorian/ph-submissions/wiki/Phase-1-Submission)  
