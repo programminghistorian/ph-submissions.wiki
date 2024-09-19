@@ -2,7 +2,6 @@
 
 Contents of this page:
 - [Overview](#overview)
-- [Process](#process)
 - [Editorial Considerations](#editorial-considerations)
 - [Difficulty Matrix](#difficulty-matrix)
 
@@ -10,31 +9,20 @@ Contents of this page:
 
 
 ## Overview
-```mermaid
-timeline
-Title Phase 2 Initial Edit
-Section Overview
-Who's responsible? : Editor
-Expected timeframe? : 30 days
-```
 
-## Process
-```mermaid
-timeline
-Section Process
-Read : Read for <br> Usability Sustainability Accessibility Inclusivity : Consider Difficulty
-Feedback : Post your feedback as a comment in the Issue : Anchor your comments to particular sections or paragraph numbers (found at the right edge of the text in the lesson's live preview) : Define Revisions or Reject
-```
+| Who is responsible?                     | Expected timeframe                |   Process & activities               |
+| -------------------------------- | ------------------------------ | ------------------------------  |
+| Editor | 30 days | <ul><li>Editor reads the submission, considering how well it meets our journal’s ambitions of **openness**, **global access**, **multilingualism** and **sustainability.**</li><li>Editor considers the lesson’s level of **difficulty** against our [matrix](/wiki/Defining-Difficulty)</li><li>Editor shares initial feedback as a comment in the GitHub issue, anchoring specific comments to sections or paragraphs (referring to numbers at the right margin of the lesson preview) to support the Author’s/Translator’s revisions in Phase 3.</li></ul>
+
 ## Editorial Considerations
 
-```mermaid
-timeline
-Section Editorial Considerations
-Usability : Usable lessons summarise learning outcomes in an opening paragraph : Are structured logically, with clear section headings and meaningful signposting : Are robust, with clear instructions and thoroughly-tested code : Keep within the word limit (8,000 words including code) 
-Sustainability : Sustainable lessons cite software versions, specify technical dependencies : Provide general methodological narratives rather than interface-specific instructions : Anticipate challenges, support trouble-shooting
-Accessibility : Accessible lessons caption images concisely, describe visuals with detailed alt-text : Provide cut and pasteable code, rather than showing it in screenshots : Keep accessibility in mind when choosing data, case studies, and software : Comply with our difficulty matrix to specify prerequisite knowledge, define technical terms, rate the complexity of install and set-up, include, outline, or reference trouble-shooting steps, and state where and how knowledge beyond the lesson's scope can be learned.
-Inclusivity : Inclusive lessons use open formats, open programming languages and open-source software : Consider implicit bias of algorithms and tools : Identify multilingual external resources and software documentation wherever possible : Are explicit if recommending learning content that is not available in the lesson's native language.
-```
+| Key considerations:                      | |
+| -------------------------------- | ------------------------------ | 
+| **Openness**                         | <ul><li>Does this lesson centre open source software, open programming languages, and open access datasets? If the method involves any proprietary software or commercial tools, we strongly recommend authors present these alongside open source alternatives, and cost-free options.</li> |  |
+| **Global access**                    | <ul><li>Does this lesson outline technical prerequisites clearly, and consider potential limitations of access to methods, software or tools? Remind authors that our readers work with different operating systems and have varying computational resources.</li> <li>Is accessibility embedded within lesson? Our readership have different abilities, and varying access needs. Directive language should avoid using sight as a metaphor for understanding; visuals, plots, and graphs must be accompanied by concise captions, and `alt-text`; tabular data and code must be provided in Markdown and raw form.</li>  |  |
+| **Multilingualism**                  | <ul><li>Has the author chosen methods, tools, and datasets that can be applied or adapted for use in languages other than English? Our strong preference is to publish lessons that will be practicable in multilingual research-contexts, and future translation.</li> <li>Has this author attempted to localise their translation by replacing datasets or case study examples with materials in the translation language to improve usability for the new audience?</li> <li>If this is a translation _to English_, encourage the author to keep non-English datasets and case study examples in place, to help our Anglophone communities learn to work with multilingual data and research materials.</li> |  |
+| **Sustainability**                   | <ul><li>Does this lesson successfully prioritise reflections, contextual discussions and overviews of practical steps over click-by-click instructions? This emphasis helps to ensure lessons remain useful beyond present-day graphical user interfaces and current software versions. Encourage authors to anticipate challenges readers may face, and guide troubleshooting.</li> <li>Does the author specify which computational environment, programming languages, packages and software versions the lesson has been developed for and tested within?</li> <li>Ask authors to include clear citations to case study sources, datasets, and software.</li> |  |
+
 
 ## Difficulty Matrix
 
