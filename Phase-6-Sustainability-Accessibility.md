@@ -1,18 +1,3 @@
-```mermaid
-timeline
-Title Phase 6 Sustainability + Accessibility
-Section Overview
-Who's responsible? : Publishing Team
-Expected timeframe? : 21 days
-```
-
-```mermaid
-timeline
-Section Process
-About: In this Phase, our Publishing Team will coordinate a series of tasks and checks to ensure the sustainability and accessibility of the lesson.
-Copyedit <br> (original lessons only) : Check for clarity, readability, typing mistakes and grammatical errors
-Typesetting, metadata + YAML : Review of the lesson’s layout and structure
-Archival hyperlinks : Replacement of external links included in the lesson with archival perma.cc hyperlinks
-Copyright : Declaration forms to acknowledge authorial/translators' copyright, and formally grant ProgHist Ltd permission to publish
-DOI : Assignment of a unique DOI (Digital Object Identifier)
-```
+| Who is responsible?                     | Expected timeframe                |   Process & activities               |
+| -------------------------------- | ------------------------------ | ------------------------------  |
+| Publishing Team (_+ Copyeditor original lessons only_) | 21-30 days |  <ul><li>Copyediting (_original lessons only_) to check the text for clarity of expression, typing mistakes and grammatical errors.</li><li>Typesetting to ensure consistent layout.</li><li>Generating archival hyperlinks.</li><li>Checking of files and metadata.</li><li>Assigning a DOI.</li><li>Collating copyright agreements.</li></ul>
