@@ -1,15 +1,3 @@
-```mermaid
-timeline
-Title Phase 7 Publication
-Section Overview
-Who's responsible? : Managing Editor
-Expected timeframe? : 14 days
-```
-
-```mermaid
-timeline
-Section Process
-Managing Editors' Review : This is a final read of the lesson to ensure that it meets our high standards of usability, sustainability, accessibility and inclusivity. : If the Managing Editor does not feel satisfied, they will refer the lesson back to the editor and author for further revisions.
-Move Files : The Managing Editor will transfer the lesson files from our Submissions Repository to the corresponding locations in Jekyll.
-Activate Promotion : Upon publication, the Managing Editor will coordinate with our Publishing Manager to initiate promotion of the new lesson. 
-```
+| Who is responsible?                     | Expected timeframe                |   Process & activities               |
+| -------------------------------- | ------------------------------ | ------------------------------  |
+| Managing Editor + Publishing Team (+ Editor _post-publication_) | 14 days | <ul><li>Managing Editor re-reads the lesson, to provide final feedback or suggest additional revisions.</li><li>Publishing Manager stages files for publication.</li><li>Managing Editor approves the lesson for publication.</li><li>Publishing Team initiates announcement + schedule promotion of the new lesson.</li><li>Publishing Team shares suggested citation + social media announcement links with all contributors to close the issue.</li><li>Editor emails both peer reviewers using **Template 4: POST-PUBLICATION THANK YOU**.</li></ul>
