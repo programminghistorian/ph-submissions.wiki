@@ -1,19 +1,3 @@
-```mermaid
-timeline
-Title Phase 3 Revision 1
-Section Overview
-Who's responsible? : Author + Editor
-Expected timeframe? : 30 days
-```
-
-```mermaid
-timeline
-Section Process
-Revise : Agree on a timeframe for the author to make the suggested revisions - a month is usually reasonable : Ask them to post a comment in the Issue when their draft is ready for your review.
-Respond : Remember that editing is a collaborative process, and will involve dialogue : Be prepared to offer generous support – the depth of editorial work involved at this phase will vary from lesson to lesson
-Reviewers <br> When to contact : Are substantive revisions needed before peer review can proceed? The right time to identify and invite two external peer reviewers, depends whether the first-round revisions are major or minor : If you think the required changes are substantial, you may want to wait until you feel satisfied with the revisions : If the required changes are minor, you may feel able to begin considering who to approach immediately, with advance notice of when you think the lesson will be ready for review.
-Reviewers <br> Who to contact : As part of our commitment to diversity, we encourage you to make a sufficient effort to invite reviewers who are distinct from you either by gender, nationality, race, age, or academic background : We created two short videos which may be useful (links below).
-```
-
-[Finding Peer Reviewers for Technical Tutorials](https://youtu.be/jp0yCePvX-k) (5:06)  
-[Approaching Peer Reviewers for Technical Tutorials](https://youtu.be/lNxuXd12jsA) (9:06)
+| Who is responsible?                     | Expected timeframe                |   Process & activities               |
+| -------------------------------- | ------------------------------ | ------------------------------- |
+| Author/Translator + Editor | 30 days | <ul><li>Editor + Author/Translator agree a timeframe for the Author/Translator to make the suggested revisions (30 days is usually reasonable).</li><li>Author/Translator revises the lesson.</li><li>Author/Translator posts a comment in the issue to confirm when the revised draft is ready for the Editor’s review.</li><br>**Note:** Revision is a collaborative process, involving dialogue. The depth of editorial work involved will vary from lesson to lesson.<br><br><li>Editor begins coordinating peer reviewers to participate in Phase 4. We encourage and celebrate diversity of gender, nationality, race, age, and academic background among our contributors. Managing Editors + Publishing Team advise Editor who among our current Peer Reviewer volunteers are available, or support the Editor to make direct approaches.</li><br>Resources 1:<br>**Template 1A: INITIAL** and (if needed) **Template 1B: INITIAL FOLLOW UP**<br>Resources 2:<br>**Template 2A: RESPONSE POSITIVE** or **Template 2A: RESPONSE NEGATIVE**<br>Resources 3:<br>[Finding Peer Reviewers for Technical Tutorials](https://youtu.be/jp0yCePvX-k) (5:06) and [Approaching Peer Reviewers for Technical Tutorials](https://youtu.be/lNxuXd12jsA) (9:06).<ul>
