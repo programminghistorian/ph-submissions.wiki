@@ -2,7 +2,7 @@ This is to keep the mermaid diagrams we developed to illustrate the publishing w
 
 ----
 
-[Overview of Editorial Workflow](#overview-of-editorial-workflow)
+[Overview of Editorial Workflow](#overview-of-editorial-workflow)    
 [Phase 0 Proposal](#Phase-0-Proposal)  
 [Phase 1 Submission](#Phase-1-Submission)  
 [Phase 2 Initial Edit](#Phase-2-Initial-Edit)  
