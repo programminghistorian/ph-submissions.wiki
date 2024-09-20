@@ -26,7 +26,7 @@ Contents of this page:
 
 ## Difficulty Matrix
 
-How do _Programming Historian_ define difficulty? 
+How does _Programming Historian_ define difficulty? 
 
 When assigning lesson **difficulty**, it is useful to consider: how much **prerequisite knowledge** is expected; whether and how **specialist or technical terms** are used and defined; the relative complexity of **install and set-up**; whether **trouble-shooting steps** are included, outlined, or referenced; where and how **knowledge beyond the lesson's scope** can be learned (through existing *Programming Historian* lessons, other written documentation), or whether applied experience is necessary.
 
