@@ -26,10 +26,19 @@ Contents of this page:
 
 ## Difficulty Matrix
 
-```mermaid
-timeline
-Section Difficulty matrix
-difficulty 1 <br> Beginner : No prior knowledge required : All steps are clearly defined : Specialist or technical terms are defined : Software packages are easy to install (no “known issues”) : Challenges that readers might encounter are anticipated, and clear trouble-shooting steps included : Further Programming Historian lessons (or external resources) for advancing new skills may be referenced.
-difficulty 2 Intermediate : Some prior knowledge is required : Existing Programming Historian lessons (or external resources) to empower less experienced readers to gain that knowledge are identified : Key steps are defined, all steps are outlined : Specialist or technical terms established by beginner lessons are used in context, while any new terms are defined : Software install and set-up may be subject to “known issues” : Challenges that readers might encounter are anticipated, and trouble-shooting steps are outlined
-difficulty 3 Advanced : Significant prior knowledge and applied experience required : Confident ability to infer intermediate-level steps expected : Specialist or technical terms are used throughout, new concepts are explained : Software and packages may be known for their complexity to install and set-up : Challenges that readers might encounter are anticipated, and trouble-shooting steps are referenced.
-```
+How do _Programming Historian_ define difficulty? 
+
+When assigning lesson **difficulty**, it is useful to consider: how much **prerequisite knowledge** is expected; whether and how **specialist or technical terms** are used and defined; the relative complexity of **install and set-up**; whether **trouble-shooting steps** are included, outlined, or referenced; where and how **knowledge beyond the lesson's scope** can be learned (through existing *Programming Historian* lessons, other written documentation), or whether applied experience is necessary.
+
+- Prerequisite knowledge
+- Handling of specialist/technical terms
+- Complexity of install and set-up
+- Support for troubleshooting
+- Guidance for further learning (towards or beyond the lesson)
+
+| Level        | Description                                                                                                                                                                                                                                                                                      |
+|--------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Beginner** | - No prior knowledge required<br> - All steps are clearly defined<br> - Specialist or technical terms are defined<br> - Software packages are easy to install (no “known issues”)<br> - Challenges that readers might encounter are anticipated, and clear trouble-shooting steps are included<br> - Further Programming Historian lessons (or external resources) for advancing new skills may be referenced |
+| **Intermediate** | - Some prior knowledge is required<br> - Existing Programming Historian lessons (or external resources) to empower less experienced readers to gain that knowledge are identified<br> - Key steps are defined, all steps are outlined<br> - Specialist or technical terms established by `beginner` lessons are used in context, while any new terms are defined<br> - Software install and set-up may be subject to “known issues”<br> - Challenges that readers might encounter are anticipated, and trouble-shooting steps are outlined |
+| **Advanced** | - Significant prior knowledge and applied experience required<br> - Confident ability to infer `intermediate`-level steps expected<br> - Specialist or technical terms are used throughout, new concepts are explained<br> - Software and packages may be known for their complexity to install and set-up<br> - Challenges that readers might encounter are anticipated, and trouble-shooting steps are referenced |
+
