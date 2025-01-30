@@ -1,4 +1,4 @@
-Editorial Guidelines
+## Publishing Workflow
 - [[Overview of Publishing Workflow]]
 - [[Phase 0 Proposal]]
 - [[Phase 1 Submission]]
@@ -9,3 +9,6 @@ Editorial Guidelines
 - [[Phase 6 Sustainability Accessibility]]
 - [[Phase 7 Publication]]
 - [[Mermaid Diagrams]]
+
+## Communication
+- [[Reviewer Email Templates]]
