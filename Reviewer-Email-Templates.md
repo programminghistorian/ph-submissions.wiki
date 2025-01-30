@@ -52,9 +52,6 @@ With best wishes,
 
 ### 1b. Initial Follow Up
 
-Subject Line:
-[Idem]
-
 Body:
 ```
 Dear NAME,
