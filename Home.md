@@ -11,5 +11,5 @@
 [Mermaid Diagrams](https://github.com/programminghistorian/ph-submissions/wiki/mermaid-diagrams)
 
 ## Communication
-[Reviewer Email Templates](https://github.com/programminghistorian/ph-submissions/wiki/reviewer-email-templates)
+[Reviewer Email Templates](https://github.com/programminghistorian/ph-submissions/wiki/reviewer-email-templates)     
 [Opening Comment Phase 4 Peer Review](https://github.com/programminghistorian/ph-submissions/wiki/opening-comment-phase-4-peer-review)
