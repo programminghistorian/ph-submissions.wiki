@@ -1,9 +1,9 @@
 You'll find below the email templates to use when communicating with peer reviewers throughout each stage of the recruitment and reviewing process.
 
 - [English](#english)
-- [Español](#espanol)
-- [Français](#francais)
-- [Português](#portugues)
+- [Español](#español)
+- [Français](#français)
+- [Português](#português)
 
 
 ## English
@@ -371,4 +371,23 @@ Si plus de 30 jours se sont écoulés depuis la date de ce mail mais que vous ê
 Nous vous remercions pour l'intérêt que vous portez à notre projet.
 
 Bien à vous,
+```
+
+
+## Português
+
+### 0. Agradecimento de submissão do formulário
+
+Subject Line:
+```
+Agradecimento de submissão do formulário: revisão por pares para o Programming Historian em português 
+```
+
+Body:
+```
+Caro(a) NOME,
+
+Agradecemos o seu interesse em fazer a revisão de uma lição do Programming Historian em português. Entraremos em contacto se recebermos uma proposta que vá ao encontro das suas áreas de especialização.
+
+Com os melhores cumprimentos,
 ```
