@@ -179,3 +179,196 @@ We are very grateful for your continued interest in our project.
 
 With best wishes,
 ```
+
+## Español
+
+0. Acuse de recibo del formulario de revisión
+
+Asunto:
+```
+Acuse de recibo del formulario de revisión por pares para Programming Historian en español
+```
+
+Cuerpo del mensaje:
+```
+Estimado/a NOMBRE:
+
+Muchas gracias por registrar tu interés en revisar una lección para Programming Historian en español. Nos pondremos en contacto contigo si recibimos una propuesta que coincida con tus áreas de especialización.
+
+Atentamente,
+```
+
+## Français
+
+### 0. Accusé de réception 
+
+Sujet:
+```
+Accusé de réception du formulaire: évaluation par les pairs pour Programming Historian en français
+```
+
+Texte:
+```
+Chère/Cher NOM,
+
+Merci d'avoir manifesté votre intérêt pour participer à l’évaluation d'une leçon de Programming Historian en français. Nous vous contacterons si nous recevons une proposition correspondant à vos domaines de spécialisation.
+
+Bien à vous,
+```
+
+### 1a. Approche initiale
+
+Sujet:
+```
+Invitation à évaluer une leçon pour Programming Historian
+```
+
+Texte:
+```
+Chère/Cher NOM,
+
+Je suis PRÉNOM NOM, et je vous écris en tant qu’éditeur·ice de Programming Historian en français.
+
+Je suis actuellement en charge du processus éditorial d’une nouvelle leçon / traduction à propos de UTILISER MÉTHODE X POUR ATTEINDRE OBJECTIF DE RECHERCHE Y, et je vous écris aujourd’hui pour vous inviter à contribuer en tant qu’évaluateur·ice de cette oeuvre.
+
+La leçon s’intitule ‘TITRE PROVISIONNEL. C’est une leçon de niveau DÉBUTANT / INTERMÉDIAIRE / AVANCÉ, écrite / traduite par AUTEUR·ICE / TRADUCTEUR ·ICE.
+
+Contribuer en tant qu’évaluateur·ices impliquera lire et tester la leçon, puis partager vos impressions avec l’auteur·ice / le·a traducteur·ice, généralement dans un délai de ~60 jours, bien que nous pouvons offrir une certaine flexibilité si vous en avez besoin. 
+
+L'entièreté du processus se déroulera dans le [Ticket #NUMERO](LINK) sur notre dépôt public GitHub, où les évaluations et la discussion se développent à travers une échange ouvert de commentaires. Notre équipe de publication et moi-même serons présent·e·s tout le long, alors vous n’aurez pas besoin d’être particulièrement à l’aise sur GitHub pour pouvoir contribuer. Un aperçu de la leçon « brouillon » est disponible ici : <LIEN>
+
+Veuillez s’il-vous-plaît confirmer si vous êtes disponible pour contribuer : je partagerai avec vous ensuite plus de détails sur comment marche notre évaluation ouverte par les pairs. 
+
+Merci beaucoup pour votre temps.
+
+Bien amicalement,
+```
+
+### 1b. Relancement en cas de non réponse 
+
+```
+Cher/Chère NOM,
+
+Je vous écris pour faire suite à mon mail (ci-dessous) qui vous invite à contribuer à Programming Historian en français en tant que pair évaluateur.
+
+La leçon s’intitule ‘'TITRE PROVISIONNEL' et un aperçu de la leçon « brouillon » est disponible ici : <LIEN>. Nous apprécions particulièrement votre expertise en [SUJET D’EXPERTISE EN LIEN AVEC LA LEÇON]. 
+
+Veuillez s’il-vous-plaît me faire savoir si vous êtes disponible, ou si vous avez des questions.
+
+Si vous n'êtes pas en mesure de participer pour le moment, je vous serais reconnaissant·e de répondre pour confirmer, car cela nous aidera à trouver un·e autre évaluateur·ice approprié·e pour cette leçon/traduction.
+
+Merci pour votre attention. 
+
+Meilleurs souhaits,
+```
+
+### 2a. Réponse positive
+
+```
+Merci, NOM.
+
+Nous sommes très heureux que vous soyez disponible pour participer. 
+
+L’évaluation ouverte par les pairs est au centre de notre processus éditorial. Cette phase suit le retour initial de l’éditeur·ice de la leçon, ainsi qu’une première série de révisions faites par l’auteur·ice/ le·a traducteur·ice. C’est une occasion importante pour que nos auteurs·ices/traducteurs·ices puissent recevoir les avis de pairs de leur communauté, détaillant leur expérience de lecture et du travail de la leçon. Les impressions que vous partagerez aideront à guider une deuxième série de révisions, avant que nous fassions avancer la leçon vers la phase de contrôle de durabilité et d’accessibilité, qui précède la publication.
+
+Nous sommes fier·e·s d'utiliser un système ouvert, dans lequel les pairs évaluateurs et les auteurs·ices/traducteurs·ices se connaissent, et où les évaluations sont publiées ouvertement dans un ticket public sur notre dépôt GitHub. Cette ouverture favorise l'échange constructif de connaissances et nous aide à élaborer des leçons pratiques, accessibles et durables.
+
+Pour pouvoir contribuer, la première étape est de nous partager votre nom d’utilisateur·ice GitHub (si vous n’en avez pas, vous pouvez [suivre ces instructions pour Créer un compte sur GitHub](https://docs.github.com/fr/get-started/start-your-journey/creating-an-account-on-github)).
+
+> Vous pouvez configurer vos notifications GitHub en naviguant vers Settings (paramètres). Sélectionnez Notifications et faites défiler pour définir vos Subscriptions. Il est utile de recevoir des notifications pour la catégorie Participating, @Mentions and Custom, pour être averti·e lorsque quelqu’un commente dans le ticket auquel vous participez, ou mentionne votre nom d’utilisateur·ice.
+
+Avant de commencer, nous vous encourageons à lire nos [consignes aux évaluateurs](https://programminghistorian.org/fr/consignes-evaluateurs), qui expliquent les éléments que nous aimerions que vous gardiez à l'esprit lorsque vous lisez la leçon et que vous rédigez votre commentaire.
+
+Comme je l’ai mentionné dans mon mail précédent, vous pouvez lire l’aperçu de la leçon via ce lien: <LIEN>. Vous remarquerez que cet aperçu indique les numéros de paragraphe dans la marge de droite, que nous vous demandons d'utiliser pour ancrer vos commentaires et questions spécifiques.
+
+Ma prochaine étape consistera à publier un commentaire d’introduction dans le [Ticket #NUMERO](lien), où je re-partagerai le lien vers l’aperçu de la leçon et vers notre [code de conduite](https://github.com/programminghistorian/jekyll/blob/gh-pages/CODE_OF_CONDUCT.md#code-de-conduite), ainsi qu’un résumé de notre politique de lutte contre le harcèlement. Ces politiques nous aident à assurer un environnement sûr et solidaire pour tous nos contributeurs. 
+
+Nous avons hâte de collaborer avec vous !  
+
+Sincèrement,
+```
+
+### 2b. Réponse négative
+
+```
+Cher/Chère NOM,
+
+Merci d’avoir confirmé que vous n'êtes pas en mesure de participer en tant qu'évaluateur·ice pour Programming Historian en français à cette occasion.
+
+>>>>>
+[FORMULAIRE]
+Êtes-vous toujours d'accord pour que nous vous contactions au sujet de votre disponibilité à participer à de futurs cycles d'évaluation ouverte par les pairs ? 
+
+Si vous répondez « oui », nous conserverons vos coordonnées dans nos dossiers. 
+Si vous répondez « non », nous supprimerons vos coordonnées.
+======
+[APPROCHE DIRECTE]
+Si vous souhaitez contribuer à Programming Historian en français en tant qu'évaluateur·ice à une autre occasion, nous vous encourageons à manifester votre intérêt via notre [formulaire Google](https://forms.gle/CCcdmye86NUoLi8X9) que vous pouvez soumettre directement en ligne. Il existe également une [version texte](https://github.com/programminghistorian/jekyll/blob/gh-pages/assets/forms/fr-ph-evaluation-par-les-pairs-formulaire.txt) que vous pouvez nous envoyer par courrier électronique, si vous préférez.
+<<<<<<
+
+Merci beaucoup pour votre temps.
+
+Bien à vous,
+```
+
+### 3. Lancement de l'évaluation
+
+```
+Cher/Chère NOM,
+
+Merci d'avoir confirmé votre nom d'utilisateur·ice GitHub - je vous ai tagué·e dans un nouveau commentaire dans le [Ticket #NUMBER](LINK), vous présentant à l'auteur·ice / traducteur·ice (PRÉNOM NOM) et au/à la second·e évaluateur·ice (PRÉNOM NOM SI CONFIRMÉ). 
+
+Veuillez poster votre commentaire dans le fil de la discussion dans les ~60 prochains jours, ou d'ici JJ MOIS. Entre-temps, vous pouvez m'écrire si vous avez des questions. 
+
+Merci encore pour votre volonté de collaborer.
+
+Avec mes meilleurs vœux,
+```
+
+### 4. Remerciement post-publication
+
+Sujet:
+```
+Merci pour votre contribution !
+```
+
+Texte:
+```
+Cher/Chère NOM,
+
+La leçon / traduction '[TITRE DE LA LEÇON](LIEN)', que vous avez généreusement évaluée pour nous, a maintenant été publiée !
+
+Nous vous sommes extrêmement reconnaissants de votre contribution. Nous considérons que les évaluateurs·ices sont essentiel·le·s à la création de leçons de haute qualité, rigoureusement testées, qui serviront l'ensemble de notre communauté - merci de partager votre expertise et votre temps.
+
+Nous nous engageons à reconnaître chaque personne qui contribue au développement de nos leçons, et nous sommes fier·e·s d'inclure votre nom dans les métadonnées de cette leçon.
+
+Nous vous invitons à visiter notre site web pour découvrir d'autres façons de [contribuer à Programming Historian](https://programminghistorian.org/fr/contribuer), [faire un don individuel](https://programminghistorian.org/fr/dons), ou nous soutenir via notre[ programme de partenariat institutionnel](https://programminghistorian.org/fr/pi). 
+
+Nous serons heureux·ses de rester en contact avec vous. 
+
+Nous vous remercions sincèrement,
+```
+
+### 5. Renouvellement de disponibilité [ENVOYÉ PAR L'ÉQUIPE DE PUBLICATION]
+
+Sujet:
+```
+Renouvellement de disponibilité
+```
+
+Texte:
+```
+Cher Chère NOM,
+
+Il y a maintenant 12 mois que vous avez manifesté votre intérêt pour être contacté afin d'évaluer une leçon de Programming Historian. Je vous écris pour vous demander si vous seriez toujours d'accord pour être contacté afin de participer à de futurs cycles d'évaluation par les pairs ?
+
+Si « oui », nous pouvons renouveler votre disponibilité et conserver vos coordonnées sur notre liste d'évaluateur·ices potentiel·les pour une période supplémentaire de 12 mois. Veuillez nous informer si votre profil ou vos domaines de spécialisation et centres d'intérêt actuels ont changé.
+
+Si « non » (ou si nous n'avons pas de nouvelles de votre part dans les 30 jours), nous supprimerons vos données.
+
+Si plus de 30 jours se sont écoulés depuis la date de ce mail mais que vous êtes toujours intéressé·e, veuillez soumettre une nouvelle réponse à notre [formulaire Google](https://forms.gle/CCcdmye86NUoLi8X9). 
+
+Nous vous remercions pour l'intérêt que vous portez à notre projet.
+
+Bien à vous,
+```
