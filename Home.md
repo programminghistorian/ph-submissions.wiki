@@ -9,3 +9,6 @@
 [Phase 6 Sustainability Accessibility](https://github.com/programminghistorian/ph-submissions/wiki/Phase-6-Sustainability-Accessibility)  
 [Phase 7 Publication](https://github.com/programminghistorian/ph-submissions/wiki/Phase-7-Publication)  
 [Mermaid Diagrams](https://github.com/programminghistorian/ph-submissions/wiki/mermaid-diagrams)
+
+## Communication
+[Reviewer Email Templates](https://github.com/programminghistorian/ph-submissions/wiki/reviewer-email-templates)
