@@ -182,7 +182,7 @@ With best wishes,
 
 ## Español
 
-0. Acuse de recibo del formulario de revisión
+### 0. Acuse de recibo del formulario de revisión
 
 Asunto:
 ```
