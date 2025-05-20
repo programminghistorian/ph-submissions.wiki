@@ -85,7 +85,7 @@ Au cours des phases 2 et 3, j'ai pu donner un premier retour sur cette leçon / 
 
 Lors de la **Phase 4 : évaluation ouverte par les pairs**, nous invitons d'autres membres de notre communauté à nous faire part de leurs commentaires.
 
-**Bienvenue** à Evaluateur1Prénom Surnom @Evaluateur et  Evaluateur2Prénom Surnom @Evaluateur. En participant à ce processus d'évaluation par les pairs, vous contribuez à la création d'une ressource technique utile et durable pour l'ensemble de la communauté. **Merci**.
+**Bienvenue** à Prénom+Surnom @Evaluateur1 et Prénom+Surnom @Evaluateur2. En participant à ce processus d'évaluation par les pairs, vous contribuez à la création d'une ressource technique utile et durable pour l'ensemble de la communauté. **Merci**.
 
 Veuillez lire la LEÇON/TRADUCTION, tester le code et publier votre évaluation sous forme de commentaire dans ce ticket avant le JJ MOIS [30 JOURS PAR DÉFAUT, MAIS PLUS LONG SI CONVENU AVEC L'ÉDITEUR].
 
