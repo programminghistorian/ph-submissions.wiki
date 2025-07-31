@@ -204,7 +204,7 @@ Atentamente,
 
 Sujet:
 ```
-Accusé de réception du formulaire: évaluation par les pairs pour Programming Historian en français
+Accusé de réception : évaluation par les pairs pour Programming Historian en français
 ```
 
 Texte:
