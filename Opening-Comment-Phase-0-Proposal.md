@@ -1,7 +1,3 @@
-    #### Opening Comment Phase 0 Proposal 
-  
----
-
 Contents of this page:
 - [English](#english)
 - [Español](#español)
