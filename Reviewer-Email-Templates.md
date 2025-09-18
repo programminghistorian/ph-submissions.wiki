@@ -182,7 +182,7 @@ With best wishes,
 
 ## Español
 
-### 0. Acuse de recibo del formulario de revisión
+### 0. Acuse de recibo del formulario de revisión [TO BE SENT BY THE PUBLISHING TEAM]
 
 Asunto:
 ```
@@ -200,7 +200,7 @@ Atentamente,
 
 ## Français
 
-### 0. Accusé de réception 
+### 0. Accusé de réception [TO BE SENT BY THE PUBLISHING TEAM]
 
 Sujet:
 ```
@@ -376,7 +376,7 @@ Bien à vous,
 
 ## Português
 
-### 0. Agradecimento de submissão do formulário
+### 0. Agradecimento de submissão do formulário [TO BE SENT BY THE PUBLISHING TEAM]
 
 Subject Line:
 ```
