@@ -8,7 +8,7 @@ You'll find below the email templates to use when communicating with peer review
 
 ## English
 
-### 0. Acknowledgement of Form Submission
+### 0. Acknowledgement of Form Submission [TO BE SENT BY THE PUBLISHING TEAM]
 
 Subject Line:
 ```
