@@ -41,7 +41,7 @@ I am currently guiding the editorial process for a new lesson / translation on t
 
 The lesson is provisionally titled 'PROVISIONAL TITLE'. It is a BEGINNER / an INTERMEDIATE / ADVANCED-level lesson authored / translated by AUTHOR / TRANSLATOR.
 
-Contributing as a reviewer involves reading and testing the lesson, then sharing your feedback with the AUTHOR / TRANSLATOR usually within the next ~60 days, although we can provide some flexibility should you need it. The whole review process will take place in [Issue #NUMBER](LINK) on our public GitHub repository, where reviews and discussions develop in an open exchange of comments. Our Publishing Team and I will be on hand throughout, so please be assured that you don’t need to be familiar with GitHub to contribute. A preview of the lesson-in-draft is available here: <PREVIEW LINK>
+Contributing as a reviewer involves reading and testing the lesson, then sharing your feedback with the AUTHOR / TRANSLATOR usually within the next ~30 days, although we can provide some flexibility should you need it. The whole review process will take place in [Issue #NUMBER](LINK) on our public GitHub repository, where reviews and discussions develop in an open exchange of comments. Our Publishing Team and I will be on hand throughout, so please be assured that you don’t need to be familiar with GitHub to contribute. A preview of the lesson-in-draft is available here: <PREVIEW LINK>
 
 Please let me know if you are available to participate, and I can share some more information about how our Open Peer Review process works.
 
@@ -125,7 +125,7 @@ Dear NAME,
 
 Thank you for confirming your GitHub username - I have tagged you in a new comment in [Issue #NUMBER](LINK), introducing you to the author / translator  (FORENAME SURNAME) and the second reviewer (FORENAME SURNAME IF CONFIRMED). 
 
-Please post your feedback as a comment in the issue thread within the next ~60 days, or by ~DD MONTH. In the meantime, please write to me if you have any questions. 
+Please post your feedback as a comment in the issue thread within the next ~30 days, or by ~DD MONTH. In the meantime, please write to me if you have any questions. 
 
 Thank you again for your willingness to collaborate.
 
@@ -233,7 +233,7 @@ Je suis actuellement en charge du processus éditorial d’une nouvelle leçon /
 
 La leçon s’intitule ‘TITRE PROVISIONNEL. C’est une leçon de niveau DÉBUTANT / INTERMÉDIAIRE / AVANCÉ, écrite / traduite par AUTEUR·ICE / TRADUCTEUR ·ICE.
 
-Contribuer en tant qu’évaluateur·ices impliquera lire et tester la leçon, puis partager vos impressions avec l’auteur·ice / le·a traducteur·ice, généralement dans un délai de ~60 jours, bien que nous pouvons offrir une certaine flexibilité si vous en avez besoin. 
+Contribuer en tant qu’évaluateur·ices impliquera lire et tester la leçon, puis partager vos impressions avec l’auteur·ice / le·a traducteur·ice, généralement dans un délai de ~30 jours, bien que nous pouvons offrir une certaine flexibilité si vous en avez besoin. 
 
 L'entièreté du processus se déroulera dans le [Ticket #NUMERO](LINK) sur notre dépôt public GitHub, où les évaluations et la discussion se développent à travers une échange ouvert de commentaires. Notre équipe de publication et moi-même serons présent·e·s tout le long, alors vous n’aurez pas besoin d’être particulièrement à l’aise sur GitHub pour pouvoir contribuer. Un aperçu de la leçon « brouillon » est disponible ici : <LIEN>
 
@@ -318,7 +318,7 @@ Cher/Chère NOM,
 
 Merci d'avoir confirmé votre nom d'utilisateur·ice GitHub - je vous ai tagué·e dans un nouveau commentaire dans le [Ticket #NUMBER](LINK), vous présentant à l'auteur·ice / traducteur·ice (PRÉNOM NOM) et au/à la second·e évaluateur·ice (PRÉNOM NOM SI CONFIRMÉ). 
 
-Veuillez poster votre commentaire dans le fil de la discussion dans les ~60 prochains jours, ou d'ici JJ MOIS. Entre-temps, vous pouvez m'écrire si vous avez des questions. 
+Veuillez poster votre commentaire dans le fil de la discussion dans les ~30 prochains jours, ou d'ici JJ MOIS. Entre-temps, vous pouvez m'écrire si vous avez des questions. 
 
 Merci encore pour votre volonté de collaborer.
 
