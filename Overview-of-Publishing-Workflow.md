@@ -6,7 +6,7 @@ Our publishing workflow moves through eight phases: **Proposal**, **Submission**
 
 | Phase                            | Who is responsible?                    | Expected timeframe:                  |
 | -------------------------------- | -------------------------------------- | ------------------------------------ |
-| **0 Proposal**                   | Managing Editor + their editorial team | 14 days feedback <br> 60 days submission |
+| **0 Proposal**                   | Managing Editor + their editorial team | 30 days feedback <br> 45 days submission |
 | **1 Submission**                 | Publishing Team                        | 7 days  |
 | **2 Initial Edit**               | Editor                                 | 30 days |
 | **3 First Revision**             | Author/Translator + Editor             | 30 days |
