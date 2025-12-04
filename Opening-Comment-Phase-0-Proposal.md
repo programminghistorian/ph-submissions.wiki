@@ -133,7 +133,14 @@ O pacote de submissão deve incluir:
 - Figuras: imagens / gráficos / diagramas (se aplicável)
 - Recursos de dados: codebooks, conjunto de dados de exemplo (se aplicável)
 
+
+TRANSLATION TO PT REQUIRED: We ask @author / @translator to share their submission package with [our publishing team by email](mailto:admin@programminghistorian.org), copying in @editor. 
+
+TRANSLATION TO PT REQUIRED: We've agreed a submission date of [45 DAYS BY DEFAULT BUT LONGER IF AGREED WITH EDITOR]. We ask @author / @translator to contact us if they need to revise this deadline. 
+
 Nossa equipe de Publicação processará os novos materiais de lição e preparará uma prévia do rascunho inicial. Eles discutirão qualquer dúvida com o colaborador e postarão um comentário nesta questão para fornecer a localização de todos os arquivos-chave, bem como um link para a prévia, onde os colaboradores poderão ler a lição conforme o rascunho avança.
+
+TRANSLATION TO PT REQUIRED: _If we have not received the submission package by [THE AGREED DATE]_, @editor will attempt to contact @author / @translator. If we do not receive any update, this issue will be closed. 
 
 O nosso Provedor de Justiça é [Luis Ferla (português)](mailto:[ferla@unifesp.br](mailto:ferla@unifesp.br)). Não hesite em contactá-lo a qualquer momento se tiver preocupações que gostaria de tratar com um observador imparcial. Entrar em contato com os ombudspersons não terá impacto no resultado de qualquer revisão por pares.
 ```
