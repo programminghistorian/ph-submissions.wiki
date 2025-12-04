@@ -35,7 +35,7 @@ The submission package should include:
 
 We ask @author / @translator to share their submission package with [our publishing team by email](mailto:admin@programminghistorian.org), copying in @editor. 
 
-We've agreed a submission date of [90 DAYS BY DEFAULT BUT LONGER IF AGREED WITH EDITOR]. We ask @author / @translator to contact us if they need to revise this deadline. 
+We've agreed a submission date of [45 DAYS BY DEFAULT BUT LONGER IF AGREED WITH EDITOR]. We ask @author / @translator to contact us if they need to revise this deadline. 
 
 _When the submission package is received_, our publishing team will process the new lesson materials, and prepare a preview of the initial draft. They will post a comment in this issue to provide the locations of all key files, as well as a link to the preview where contributors can read the lesson as the draft progresses. 
 
