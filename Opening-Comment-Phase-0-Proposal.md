@@ -48,7 +48,8 @@ Our dedicated ombudsperson is [Ian Milligan (English)](mailto:i2milligan@uwaterl
 ## Español
 
 ```
-Programming Historian en español ha recibido y aceptado una nueva propuesta con el título provisional "TÍTULO PROVISIONAL" por @author / una traducción de '[ORIGINAL LESSON TITLE](link-to-original-lesson)' por @translator.
+
+_Programming Historian en español_ ha recibido y aceptado una nueva propuesta con el título provisional "TÍTULO PROVISIONAL" por @author / una traducción de '[ORIGINAL LESSON TITLE](link-to-original-lesson)' por @translator.
 
 Los objetivos de la lección propuesta son:
 
@@ -56,15 +57,32 @@ Los objetivos de la lección propuesta son:
 - objetivo de la lección 2
 - objetivo de la lección 3 ...
 
-El paquete de envío del tutorial debe incluir:
 
-Lesson text (written in Markdown)
-Figures: images / plots / graphs (if using)
-Data assets: codebooks, sample dataset (if using)
+He compartido esta propuesta con el equipo de español para recabar sus opiniones. Hemos considerado esta propuesta por:
 
-@author enviará el paquete al [equipo de publicaciones por email](mailto:admin@programminghistorian.org), con copia a @editor y @ManagingEditor.
+- **Transparencia**: abogamos por el uso de software de código abierto, lenguajes de programación abiertos y conjuntos de datos abiertos.
+- **Acceso global**: nuestros lectores trabajan con diferentes sistemas operativos y recursos informáticos variados.
+- **Multilingüismo**: valoramos las metodologías y herramientas que pueden aplicarse o adaptarse para su uso en contextos de investigación multilingües.
+- **Sostenibilidad**: nos comprometemos a publicar recursos de aprendizaje que sigan siendo útiles más allá de las interfaces gráficas de usuario y las versiones de software actuales.
 
-La propuesta será recibida para mediados de [FECHA] o, de ser necesario, la autora contactará a los editores para hacerles saber de su retraso o cambio de planes.
+**Nos complace haber invitado a @author / @translator a desarrollar esta propuesta para su presentación bajo la supervisión de @editor como editor/a.**
+
+El paquete de presentación debe incluir:
+
+- Texto de la lección (escrito en Markdown)
+	- Para obtener orientación, recomendamos la lección de Sarah Simpkin: [Introducción a Markdown](https://programminghistorian.org/es/lecciones/introduccion-a-markdown).
+- Figuras: imágenes, diagramas, gráficos (si se utilizan)
+- Datos: diccionarios de datos, conjunto de datos de ejemplo (si se utilizan)
+
+Solicitamos al autor/traductor que comparta su paquete de envío con [nuestro equipo editorial por correo electrónico](mailto:admin@programminghistorian.org), con copia a la persona editora.
+
+Hemos acordado una fecha límite de entrega de [45 DÍAS POR DEFECTO, PERO PUEDE SER MAYOR SI SE ACUERDA CON EL EDITOR]. Rogamos a @autor / @traductor que se ponga en contacto con nosotros si necesita modificar esta fecha límite.
+
+_Una vez recibido el paquete de envío_, nuestro equipo editorial procesará los nuevos materiales de la lección y preparará una vista previa del borrador inicial. Publicarán un comentario en este hilo para indicar la ubicación de todos los archivos clave, así como un enlace a la vista previa donde los colaboradores podrán leer la lección a medida que avanza el borrador.
+
+_Si no recibimos el paquete de envío antes de [DÍA DEL MES DEL AÑO]_, el editor intentará ponerse en contacto con el autor/traductor. Si no recibimos ninguna respuesta, este caso se cerrará.
+
+Nuestra mediadora es Silvia Gutiérrez De la Torre (español) (silviaegt@gmail.com). No dudes en ponerse en contacto con ella en cualquier momento si tienes alguna inquietud que prefieras que sea atendida por un observador imparcial. Contactar con la mediadora no afectará el resultado de ninguna revisión por pares.
 ```
 
 ## Français
