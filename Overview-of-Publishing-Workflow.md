@@ -12,5 +12,5 @@ Our publishing workflow moves through eight phases: **Proposal**, **Submission**
 | **3 First Revision**             | Author/Translator + Editor             | 30 days |
 | **4 Open Peer Review**           | Reviewers + Editor                     | 30 days |
 | **5 Second Revision**            | Author/Translator + Editor             | 30 days |
-| **6 Sustainability + Accessibility** | Publishing Team (+ Copyeditor _original lessons only_)         | 21-30 days |
+| **6 Sustainability + Accessibility** | Publishing Team (+ Copyeditor)         | 21-30 days |
 | **7 Publication**                | Managing Editor + Publishing Team      | 14 days |
