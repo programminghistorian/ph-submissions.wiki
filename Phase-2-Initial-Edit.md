@@ -14,6 +14,16 @@ Contents of this page:
 | -------------------------------- | ------------------------------ | ------------------------------  |
 | Editor | 30 days | <ul><li>Editor reads the submission, considering how well it meets our journal’s ambitions of **openness**, **global access**, **multilingualism** and **sustainability.**</li><li>Editor considers the lesson’s level of **difficulty** against our [matrix](#difficulty-matrix)</li><li>Editor shares initial feedback as a comment in the GitHub issue, anchoring specific comments to sections or paragraphs (referring to numbers at the right margin of the lesson preview) to support the Author’s/Translator’s revisions in Phase 3.</li></ul>
 
+
+The considerations outlined below are intended as prompts for editorial reflection rather than a checklist. While editors may find it useful to assess whether a lesson addresses particular issues, the purpose of initial feedback is not simply to record compliance with our publishing criteria.
+
+We encourage editors to engage with the lesson as a reader and identify opportunities for improvement. A strong initial feedback comment should explain how the lesson currently supports (or could more effectively support) our ambitions for openness, global access, multilingualism, and sustainability. Editors have an opportunity to provide constructive observations and suggestions that help authors/translators strengthen their draft.
+
+For example, an editor might suggest where open-source alternatives for proprietary software could be introduced, or where the rationale for selecting a particular tool could be clarified. An editor might identify specific places where technical steps could be explained more clearly, or comment on the how the writing might be adjusted to suit the intended reading audience's level of experience.
+
+The goal of feedback at the Initial Edit phase is to help authors/translators develop their work. Editors do not need to identify every possible issue, nor are they expected to produce a comprehensive review at this stage. But we are seeking thoughtful engagement with the lesson's content and audience, and feedback highlighting the most significant ways in which the draft could better reflect the _Programming Historian_'s values to improve its usefulness for readers. 
+
+
 ## Editorial Considerations
 
 | Key considerations:                      | |
