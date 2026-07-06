@@ -82,7 +82,7 @@ _Una vez recibido el paquete de envío_, nuestro equipo editorial procesará los
 
 _Si no recibimos el paquete de envío antes de [DÍA DEL MES DEL AÑO]_, el editor intentará ponerse en contacto con el autor/traductor. Si no recibimos ninguna respuesta, este caso se cerrará.
 
-Nuestra mediadora es Silvia Gutiérrez De la Torre (español) (silviaegt@gmail.com). No dudes en ponerse en contacto con ella en cualquier momento si tienes alguna inquietud que prefieras que sea atendida por un observador imparcial. Contactar con la mediadora no afectará el resultado de ninguna revisión por pares.
+Nuestra mediadora es Silvia Gutiérrez De la Torre (español) (silviaegt@wikimedia.org). No dudes en ponerse en contacto con ella en cualquier momento si tienes alguna inquietud que prefieras que sea atendida por un observador imparcial. Contactar con la mediadora no afectará el resultado de ninguna revisión por pares.
 ```
 
 ## Français
