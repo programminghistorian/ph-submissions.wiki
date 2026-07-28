@@ -19,7 +19,7 @@ Body:
 ```
 Dear NAME,
 
-Thank you very much for registering your interest in reviewing a lesson for Programming Historian in English. We will be in touch if we are developing a submission which matches your areas of specialisation.
+Thank you for registering your interest in reviewing a lesson for Programming Historian in English. We will be in touch if we are developing a submission which matches your areas of specialisation.
 
 ```
 
