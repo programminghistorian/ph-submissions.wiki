@@ -201,21 +201,21 @@ Atentamente,
 
 Asunto:
 ```
-Invitación para revisar para Programming Historian en español
+Invitación a revisar para Programming Historian en español
 ```
 Cuerpo del mensaje:
 ```
 Estimado/a/e NOMBRE:
 
-Mi nombre es NOMBRE APELLIDO y hoy escribo en mi capacidad como editor/a de Programming Historian en español. 
+Mi nombre es NOMBRE APELLIDO y hoy le escribo en mi capacidad de editor/a de Programming Historian en español. 
 
 Estoy guiando el proceso editorial de una nueva lección / traducción sobre USO DEL MÉTODO PARA LOGRAR EL OBJETIVO DE LA INVESTIGACIÓN, y le escribo para invitarlo/a/e a contribuir como revisor/a de pares para este artículo.
 
-La lección se titula provisionalmente "TÍTULO PROVISIONAL". Es una lección de nivel PRINCIPIANTE/INTERMEDIO/AVANZADO, escrita y traducida por el AUTOR/TRADUCTOR.
+La lección se titula provisionalmente "TÍTULO PROVISIONAL". Es una lección de nivel PRINCIPIANTE/INTERMEDIO/AVANZADO, escrita y traducida por AUTOR/TRADUCTOR.
 
-Contribuir como revisor/a involucra leer y probar la lección, para después compartir tus comentarios con el/la AUTOR / TRADUCTOR normalmente en el plazo de 30 días, aunque ofrecemos cierta flexibilidad en los tiempos si la necesitas. El proceso de revisión tendrá lugar en [Issue #NUMBER](LINK)] de nuestro repositorio público en GitHub, donde desarrollamos las revisiones mediante un intercambio abierto de ideas y comentarios. Nuestro Equipo de Publicaciones y yo estaremos disponibles durante el proceso así que tenga la seguridad de que no necesita estar familiarizado con GitHub para poder contribuir con su revisión. En el siguiente enlace podrá encontrar una previsualización de la lección: <PREVIEW LINK>
+Contribuir como revisor/a involucra leer y probar la lección, para después compartir tus comentarios con el/la AUTOR / TRADUCTOR, normalmente en el plazo de 30 días, aunque ofrecemos cierta flexibilidad en los tiempos si la necesitas. El proceso de revisión tendrá lugar en [Issue #NUMBER](LINK)] de nuestro repositorio público en GitHub, donde desarrollamos las revisiones mediante un intercambio abierto de ideas y comentarios. Nuestro Equipo de Publicaciones y yo estaremos disponibles durante el proceso, así que tenga la seguridad de que no necesita estar familiarizada/o con GitHub para poder contribuir con su revisión. En el siguiente enlace podrá encontrar una previsualización de la lección: <PREVIEW LINK>
 
-Por favor, déjeme saber si tiene disponibilidad para participar y así compartirle más información sobre cómo funciona nuestro proceso de Revisión por pares en abierto. 
+Por favor, hágame saber si tiene disponibilidad para participar, para así compartirle más información sobre cómo funciona nuestro proceso de revisión por pares en abierto. 
 
 Muchas gracias por adelantado. 
 Un saludo cordial, 
