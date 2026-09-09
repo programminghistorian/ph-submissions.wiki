@@ -379,7 +379,7 @@ Texte:
 ```
 Chère/Cher NOM,
 
-Merci d'avoir manifesté votre intérêt pour participer à l’évaluation d'une leçon de Programming Historian en français. Nous vous contacterons si nous recevons une proposition correspondant à vos domaines de spécialisation.
+Merci d'avoir manifesté votre intérêt pour participer à l’évaluation d'une leçon de Programming Historian en français. Nous vous contacterons si nous recevons une proposition correspondant à vos domaines d’expertise.
 
 Bien à vous,
 ```
@@ -397,7 +397,7 @@ Chère/Cher NOM,
 
 Je suis PRÉNOM NOM, et je vous écris en tant qu’éditeur·ice de Programming Historian en français.
 
-Je suis actuellement en charge du processus éditorial d’une nouvelle leçon / traduction à propos de UTILISER MÉTHODE X POUR ATTEINDRE OBJECTIF DE RECHERCHE Y, et je vous écris aujourd’hui pour vous inviter à contribuer en tant qu’évaluateur·ice de cette oeuvre.
+Je suis actuellement en charge du processus éditorial d’une nouvelle leçon / traduction à propos de UTILISER MÉTHODE X POUR ATTEINDRE OBJECTIF DE RECHERCHE Y, et je vous écris aujourd’hui pour vous inviter à contribuer en tant qu’évaluateur·ice à ce tutoriel.
 
 La leçon s’intitule ‘TITRE PROVISIONNEL. C’est une leçon de niveau DÉBUTANT / INTERMÉDIAIRE / AVANCÉ, écrite / traduite par AUTEUR·ICE / TRADUCTEUR ·ICE.
 
@@ -405,11 +405,11 @@ Contribuer en tant qu’évaluateur·ices impliquera lire et tester la leçon, p
 
 L'entièreté du processus se déroulera dans le [Ticket #NUMERO](LINK) sur notre dépôt public GitHub, où les évaluations et la discussion se développent à travers une échange ouvert de commentaires. Notre équipe de publication et moi-même serons présent·e·s tout le long, alors vous n’aurez pas besoin d’être particulièrement à l’aise sur GitHub pour pouvoir contribuer. Un aperçu de la leçon « brouillon » est disponible ici : <LIEN>
 
-Veuillez s’il-vous-plaît confirmer si vous êtes disponible pour contribuer : je partagerai avec vous ensuite plus de détails sur comment marche notre évaluation ouverte par les pairs. 
+Pourriez vous, s’il-vous-plaît, nous dire si vous êtes intéressé·e et disponible pour contribuer ? Si oui, je partagerai avec vous plus de détails sur comment marche notre évaluation ouverte par les pairs. 
 
 Merci beaucoup pour votre temps.
 
-Bien amicalement,
+Cordialement,
 ```
 
 ### 1b. Relancement en cas de non réponse 
@@ -417,17 +417,17 @@ Bien amicalement,
 ```
 Cher/Chère NOM,
 
-Je vous écris pour faire suite à mon mail (ci-dessous) qui vous invite à contribuer à Programming Historian en français en tant que pair évaluateur.
+Je vous écris pour faire suite à mon mail (ci-dessous) qui vous invite à contribuer à Programming Historian en français en tant qu’évaluateur.
 
 La leçon s’intitule ‘'TITRE PROVISIONNEL' et un aperçu de la leçon « brouillon » est disponible ici : <LIEN>. Nous apprécions particulièrement votre expertise en [SUJET D’EXPERTISE EN LIEN AVEC LA LEÇON]. 
 
-Veuillez s’il-vous-plaît me faire savoir si vous êtes disponible, ou si vous avez des questions.
+Pourriez s’il-vous-plaît me faire savoir si vous êtes disponible ou si vous avez des questions avant un éventuel accord ?
 
-Si vous n'êtes pas en mesure de participer pour le moment, je vous serais reconnaissant·e de répondre pour confirmer, car cela nous aidera à trouver un·e autre évaluateur·ice approprié·e pour cette leçon/traduction.
+Si vous n'êtes pas en mesure de participer pour le moment, pourriez-vous tout de même nous faire un retour par mail afin que nous puissions chercher un·e autre évaluateur·ice approprié·e pour cette leçon/traduction.
 
 Merci pour votre attention. 
 
-Meilleurs souhaits,
+Cordialement,
 ```
 
 ### 2a. Réponse positive
@@ -437,7 +437,7 @@ Merci, NOM.
 
 Nous sommes très heureux que vous soyez disponible pour participer. 
 
-L’évaluation ouverte par les pairs est au centre de notre processus éditorial. Cette phase suit le retour initial de l’éditeur·ice de la leçon, ainsi qu’une première série de révisions faites par l’auteur·ice/ le·a traducteur·ice. C’est une occasion importante pour que nos auteurs·ices/traducteurs·ices puissent recevoir les avis de pairs de leur communauté, détaillant leur expérience de lecture et du travail de la leçon. Les impressions que vous partagerez aideront à guider une deuxième série de révisions, avant que nous fassions avancer la leçon vers la phase de contrôle de durabilité et d’accessibilité, qui précède la publication.
+L’évaluation ouverte par les pairs est au centre de notre processus éditorial. Cette phase fait suite au retour initial de l’éditeur·ice de la leçon, ainsi qu’à une première série de révisions faites par l’auteur·ice/ le·a traducteur·ice. Cette phase d’évaluation ouverte est une occasion pour nos auteurs·ices/traducteurs·ices de recevoir les avis des membres de leur communauté sur leur expérience de lecture et d’expérimentation de la leçon. Les impressions que vous partagerez nous permettrons d’améliorer la leçon, grâce à une deuxième série de révisions demandée à l’auteur·ice/ le·a traducteur·ice. Puis le processus éditorial pourra suivre son cours vers une dernière phase de contrôle puis enfin vers une publication sur notre site Internet.
 
 Nous sommes fier·e·s d'utiliser un système ouvert, dans lequel les pairs évaluateurs et les auteurs·ices/traducteurs·ices se connaissent, et où les évaluations sont publiées ouvertement dans un ticket public sur notre dépôt GitHub. Cette ouverture favorise l'échange constructif de connaissances et nous aide à élaborer des leçons pratiques, accessibles et durables.
 
@@ -453,7 +453,7 @@ Ma prochaine étape consistera à publier un commentaire d’introduction dans l
 
 Nous avons hâte de collaborer avec vous !  
 
-Sincèrement,
+Encore merci et cordialement,
 ```
 
 ### 2b. Réponse négative
@@ -508,11 +508,11 @@ La leçon / traduction '[TITRE DE LA LEÇON](LIEN)', que vous avez généreuseme
 
 Nous vous sommes extrêmement reconnaissants de votre contribution. Nous considérons que les évaluateurs·ices sont essentiel·le·s à la création de leçons de haute qualité, rigoureusement testées, qui serviront l'ensemble de notre communauté - merci de partager votre expertise et votre temps.
 
-Nous nous engageons à reconnaître chaque personne qui contribue au développement de nos leçons, et nous sommes fier·e·s d'inclure votre nom dans les métadonnées de cette leçon.
+Nous nous engageons à reconnaître chaque personne qui contribue au développement de nos leçons et nous sommes fier·e·s d'inclure votre nom dans les métadonnées de cette leçon.
 
 Nous vous invitons à visiter notre site web pour découvrir d'autres façons de [contribuer à Programming Historian](https://programminghistorian.org/fr/contribuer), [faire un don individuel](https://programminghistorian.org/fr/dons), ou nous soutenir via notre[ programme de partenariat institutionnel](https://programminghistorian.org/fr/pi). 
 
-Nous serons heureux·ses de rester en contact avec vous. 
+Nous serions heureux·ses de collaborer de nouveau avec vous ! 
 
 Nous vous remercions sincèrement,
 ```
