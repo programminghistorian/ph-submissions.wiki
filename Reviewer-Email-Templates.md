@@ -401,9 +401,9 @@ Je suis actuellement en charge du processus éditorial d’une nouvelle leçon /
 
 La leçon s’intitule ‘TITRE PROVISIONNEL. C’est une leçon de niveau DÉBUTANT / INTERMÉDIAIRE / AVANCÉ, écrite / traduite par AUTEUR·ICE / TRADUCTEUR ·ICE.
 
-Contribuer en tant qu’évaluateur·ices impliquera lire et tester la leçon, puis partager vos impressions avec l’auteur·ice / le·a traducteur·ice, généralement dans un délai de ~30 jours, bien que nous pouvons offrir une certaine flexibilité si vous en avez besoin. 
+Contribuer en tant qu’évaluateur·ices signifie lire et tester la leçon, puis partager vos impressions avec l’auteur·ice / le·a traducteur·ice, généralement dans un délai de ~30 jours, bien que nous pouvons offrir une certaine flexibilité si vous en avez besoin. 
 
-L'entièreté du processus se déroulera dans le [Ticket #NUMERO](LINK) sur notre dépôt public GitHub, où les évaluations et la discussion se développent à travers une échange ouvert de commentaires. Notre équipe de publication et moi-même serons présent·e·s tout le long, alors vous n’aurez pas besoin d’être particulièrement à l’aise sur GitHub pour pouvoir contribuer. Un aperçu de la leçon « brouillon » est disponible ici : <LIEN>
+L'entièreté du processus se déroulera dans le [Ticket #NUMERO](LINK) sur notre dépôt public GitHub, où les évaluations et la discussion se développent à travers un échange ouvert de commentaires. Notre équipe de publication et moi-même serons présent·e·s tout le long, alors vous n’aurez pas besoin d’être particulièrement à l’aise sur GitHub pour pouvoir contribuer. Un aperçu de la leçon « brouillon » est disponible ici : <LIEN>
 
 Pourriez vous, s’il-vous-plaît, nous dire si vous êtes intéressé·e et disponible pour contribuer ? Si oui, je partagerai avec vous plus de détails sur comment marche notre évaluation ouverte par les pairs. 
 
