@@ -544,18 +544,175 @@ Bien à vous,
 
 ## Português
 
-### 0. Agradecimento de submissão do formulário [TO BE SENT BY THE PUBLISHING TEAM]
+### 0. Confirmação de envio do formulário [A SER ENVIADA PELA EQUIPE DE PUBLICAÇÃO]
 
-Subject Line:
+Assunto:
 ```
-Agradecimento de submissão do formulário: revisão por pares para o Programming Historian em português 
+Confirmação de envio do formulário: revisão por pares para o Programming Historian em português
 ```
 
-Body:
+Corpo:
 ```
-Caro(a) NOME,
+Prezado(a) NAME,
 
-Agradecemos o seu interesse em fazer a revisão de uma lição do Programming Historian em português. Entraremos em contacto se recebermos uma proposta que vá ao encontro das suas áreas de especialização.
+Agradecemos por manifestar seu interesse em revisar uma lição para o Programming Historian em português. Entraremos em contato caso estejamos desenvolvendo uma submissão que corresponda às suas áreas de especialização.
 
-Com os melhores cumprimentos,
+Atenciosamente,
 ```
+
+### 1a. Contato inicial
+
+Assunto:
+```
+Convite para revisar para o Programming Historian em português
+```
+
+Corpo:
+```
+Prezado(a) NAME,
+
+Meu nome é FORENAME SURNAME e escrevo na condição de editor(a) do Programming Historian (edição LANGUAGE).
+
+No momento, acompanho o processo editorial de uma nova lição/tradução sobre o tema USING METHOD TO ACHIEVE RESEARCH AIM e escrevo para convidá-lo(a) a contribuir como revisor(a) deste material.
+
+O título provisório da lição é “PROVISIONAL TITLE”. Trata-se de uma lição de nível INICIANTE / INTERMEDIÁRIO / AVANÇADO, de autoria/tradução de AUTHOR / TRANSLATOR.
+
+Contribuir como revisor(a) envolve ler e testar a lição e, em seguida, compartilhar seu *feedback* com AUTHOR / TRANSLATOR, geralmente nos próximos 30 dias, embora possamos oferecer alguma flexibilidade caso seja necessário. Todo o processo de revisão ocorrerá na [*Issue* nº NUMBER](LINK) de nosso repositório público no GitHub, onde as revisões e discussões se desenvolvem em uma troca aberta de comentários. Nossa equipe de publicação e eu estaremos disponíveis durante todo o processo. Portanto, não é necessário ter familiaridade com o GitHub para contribuir. Uma pré-visualização da lição em elaboração está disponível aqui: <PREVIEW LINK>
+
+Informe, por favor, se tem disponibilidade para participar. Nesse caso, poderei compartilhar mais informações sobre o funcionamento de nosso processo de revisão aberta por pares.
+
+Agradeço muito por seu tempo.
+
+Atenciosamente,
+```
+
+### 1b. Retomada do contato inicial
+
+Corpo:
+```
+Prezado(a) NAME,
+
+Escrevo para retomar meu email abaixo, que convida você a contribuir com o Programming Historian (edição LANGUAGE) como revisor(a).
+
+O título provisório da lição é “PROVISIONAL TITLE”, e uma pré-visualização da lição em elaboração está disponível aqui: <PREVIEW LINK>. Sua especialização em [AREA OF EXPERTISE RELATED TO THE LESSON] seria particularmente valiosa.
+
+Informe, por favor, se tem disponibilidade ou se possui alguma pergunta.
+
+Caso não tenha disponibilidade para participar no momento, agradeço se puder responder para confirmar. Isso nos ajudará a encontrar outro(a) revisor(a) adequado(a) para esta lição/tradução.
+
+Agradeço por sua consideração.
+
+Atenciosamente,
+```
+
+### 2a. Resposta positiva
+
+```
+Agradeço, NAME.
+
+Ficamos muito contentes por sua disponibilidade para participar.
+
+A revisão aberta por pares está no centro de nosso fluxo de trabalho editorial. Esta fase sucede o *feedback* inicial do(a) editor(a) e a primeira rodada de revisões do(a) autor(a)/tradutor(a). Ela oferece uma oportunidade importante para que autores e tradutores recebam *feedback* de pares da comunidade sobre suas experiências de leitura e de execução da lição. O *feedback* compartilhado por você orientará uma segunda rodada de revisões, antes de avançarmos a lição para as verificações de sustentabilidade e acessibilidade que antecedem a publicação.
+
+Temos muito orgulho de utilizar um sistema aberto, no qual revisores e autor(a)/tradutor(a) se conhecem e no qual as revisões são publicadas abertamente em uma *issue* pública de nosso repositório no GitHub. Essa abertura promove um intercâmbio construtivo de conhecimento e nos ajuda a elaborar lições práticas, acessíveis e sustentáveis.
+
+Para contribuir, o primeiro passo é **fornecer seu nome de usuário no GitHub**. Caso ainda não tenha um, você pode [seguir estas instruções para criar uma conta no GitHub](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github).
+
+> É possível configurar as notificações do GitHub em Settings. Selecione Notifications e role a página até definir suas Subscriptions. Pode ser útil receber notificações nas categorias Participating, @Mentions e Custom, para ser avisado(a) quando alguém comentar em uma *issue* para a qual você contribuiu ou fizer @mentions ao seu nome de usuário.
+
+Antes de começar, recomendamos a leitura de nossas [Diretrizes para Revisores](https://programminghistorian.org/en/reviewer-guidelines), que apresentam os elementos que pedimos que você considere ao ler a lição e formular seu *feedback*.
+
+Como mencionei no email anterior, você pode ler uma pré-visualização da lição no navegador por meio deste *link*: <PREVIEW LINK>. Essa pré-visualização apresenta números de parágrafo na margem direita. Pedimos que os utilize para ancorar comentários e perguntas específicos.
+
+Meu próximo passo será publicar um comentário introdutório na [*Issue* nº NUMBER](LINK). Nela, compartilharei novamente este *link* para a pré-visualização da lição, juntamente com um *link* para nosso [Código de Conduta](https://github.com/programminghistorian/jekyll?tab=coc-ov-file#readme) e um resumo de nossa política antiassédio. Essas políticas nos ajudam a garantir um ambiente seguro e acolhedor para todas as pessoas colaboradoras.
+
+Esperamos colaborar com você.
+
+Atenciosamente,
+```
+
+### 2b. Resposta negativa
+
+```
+Prezado(a) NAME,
+
+Agradecemos por confirmar que não tem disponibilidade para participar, nesta ocasião, como revisor(a) do Programming Historian (edição LANGUAGE).
+
+>>>>>
+[REVIEWER FORM CONTACT]
+Você ainda concorda que entremos em contato sobre sua disponibilidade para participar de futuras rodadas de revisão por pares?
+
+Se a resposta for “Sim”, manteremos seus dados em nossos registros.
+Se a resposta for “Não”, excluiremos seus dados.
+====
+[DIRECT APPROACH]
+Caso queira contribuir no futuro com o Programming Historian (edição LANGUAGE) como revisor(a), recomendamos manifestar seu interesse por meio de nosso [Formulário Google](LINK), que pode ser enviado diretamente *online*. Há também uma [versão em texto simples](LINK), que você pode nos encaminhar por email, se preferir.
+<<<<<<<
+
+Agradecemos por seu tempo.
+
+Atenciosamente,
+```
+
+### 3. Início da revisão
+
+```
+Prezado(a) NAME,
+
+Agradeço por confirmar seu nome de usuário no GitHub. Marquei você em um novo comentário na [*Issue* nº NUMBER](LINK), apresentando-o(a) ao(à) autor(a)/tradutor(a) (FORENAME SURNAME) e ao(à) segundo(a) revisor(a) (FORENAME SURNAME IF CONFIRMED).
+
+Publique seu *feedback* como comentário na discussão da *issue* nos próximos 30 dias, ou até DD de MONTH. Enquanto isso, escreva caso tenha alguma pergunta.
+
+Agradeço novamente por sua disposição em colaborar.
+
+Atenciosamente,
+```
+
+### 4. Agradecimento após a publicação
+
+Assunto:
+```
+Agradecemos por sua contribuição!
+```
+
+Corpo:
+```
+Prezado(a) NAME,
+
+A lição/tradução “[LESSON TITLE](LINK)”, que você gentilmente revisou para nós, foi publicada.
+
+Somos muito gratos por sua contribuição. Consideramos os revisores essenciais para a criação de lições de alta qualidade, rigorosamente testadas e valiosas para toda a comunidade. Agradecemos por compartilhar sua especialização e seu tempo.
+
+Temos o compromisso de reconhecer cada pessoa que contribui para o desenvolvimento de nossas lições. Temos orgulho de incluir seu nome nos principais metadados desta lição.
+
+Visite nosso *site* para conhecer outras maneiras de [contribuir com o Programming Historian](https://programminghistorian.org/en/contribute), [fazer uma doação individual](https://programminghistorian.org/en/individual) ou nos apoiar por meio de nosso [Programa de Parcerias Institucionais](https://programminghistorian.org/en/ipp).
+
+Esperamos manter contato.
+
+Agradecemos sinceramente,
+```
+
+### 5. Renovação da disponibilidade [A SER ENVIADA PELA EQUIPE DE PUBLICAÇÃO]
+
+Assunto:
+```
+Renovação de seu interesse na revisão por pares do Programming Historian
+```
+
+Corpo:
+```
+Prezado(a) NAME,
+
+Já se passaram 12 meses desde que você manifestou interesse em receber contato para revisar uma lição do Programming Historian. Escrevo para perguntar se ainda concorda que entremos em contato sobre sua disponibilidade para participar de futuras rodadas de revisão por pares.
+
+Se a resposta for “Sim”, poderemos renovar sua disponibilidade e manter seus dados em nossa lista de potenciais revisores por mais 12 meses. Informe também se seu perfil ou suas atuais áreas de especialização e interesse mudaram.
+
+Se a resposta for “Não” — ou se não recebermos resposta em até 30 dias — excluiremos seus dados.
+
+Caso tenham se passado mais de 30 dias desde a data deste email, mas você ainda tenha interesse em revisar para nós, [envie uma nova resposta ao nosso Formulário Google](https://forms.gle/tMBX5EXxNxrLAumA9).
+
+Agradecemos muito seu interesse contínuo em nosso projeto.
+
+Atenciosamente,
+```
+
