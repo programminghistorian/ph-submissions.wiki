@@ -112,15 +112,15 @@ L’aperçu de la leçon:
 ## Português
 
 ```
-### Open Peer Review
+### Revisão aberta por pares
 
-During Phases 2 and 3, I provided initial feedback on this lesson /  translation, then worked with @author / @translator to complete a first round of revisions.
+Durante as Fases 2 e 3, forneci *feedback* inicial sobre esta lição/tradução e, em seguida, trabalhei com @author / @translator para concluir uma primeira rodada de revisões.
 
-In **Phase 4 Open Peer Review**, we invite feedback from others in our community.
+Na **Fase 4: revisão aberta por pares**, convidamos outras pessoas da comunidade a oferecer *feedback*.
 
-**Welcome** Reviewer1Forename Reviewer1Surname @Reviewer and Reviewer2Forename Reviewer2Surname @Reviewer. By participating in this peer review process, you are contributing to the creation of a useful and sustainable technical resource for the whole community. **Thank you**.
+**Boas-vindas** a Reviewer1Forename Reviewer1Surname @Reviewer e Reviewer2Forename Reviewer2Surname @Reviewer. Ao participar deste processo de revisão por pares, vocês contribuem para a criação de um recurso técnico útil e sustentável para toda a comunidade. **Agradecemos**.
 
-Please read the lesson/translation, test the code, and post your review as a comment in this issue by Month DD [30 DAYS BY DEFAULT BUT LONGER IF AGREED WITH EDITOR].
+Leiam a lição/tradução, testem o código e publiquem sua revisão como comentário nesta *issue* até DD de Mês [30 DIAS POR PADRÃO, MAS PRAZO MAIOR SE ACORDADO COM O(A) EDITOR(A)].
 
 Diretrizes para Revisores:
 - <https://programminghistorian.org/pt/directrizes-revisor>
@@ -130,14 +130,14 @@ A pré-visualização da lição:
 - <http://programminghistorian.github.io/ph-submissions/pt/esbocos/traducoes/lesson-slug>
 
 --
-**Notes**:
+**Notas**:
 
-- All participants in this discussion are advised to read and be guided by our shared [Code of Conduct](https://github.com/programminghistorian/jekyll/blob/gh-pages/CODE_OF_CONDUCT.md).
-- Members of the wider community may also choose to contribute reviews.
-- All participants must adhere to our anti-harassment policy:
+- Recomendamos que todas as pessoas participantes desta discussão leiam e sejam orientadas por nosso [Código de Conduta](https://github.com/programminghistorian/jekyll/blob/gh-pages/CODE_OF_CONDUCT.md) compartilhado.
+- Membros da comunidade mais ampla também podem optar por contribuir com revisões.
+- Todas as pessoas participantes devem aderir à nossa política antiassédio:
 
->#### Política anti-assédio
->Esta é uma declaração dos princípios do _Programming Historian em português_ onde são definidas as expectativas para o tom e estilo de toda a comunicação entre revisores, autores, editores e participantes dos nossos fóruns públicos.
+>#### Política antiassédio
+>Esta é uma declaração dos princípios do _Programming Historian em português_, em que se definem as expectativas para o tom e o estilo de toda a comunicação entre revisores, autores, editores e participantes de nossos fóruns públicos.
 >
->_Programming Historian em português_ dedica-se a criar um ambiente académico aberto em que os membros da comunidade podem examinar em liberdade e detalhadamente ideias, fazer perguntas, sugestões ou pedir esclarecimentos. Este espaço tem que ser livre de assédio para todos no projeto, independentemente do género, identidade e expressão de género, orientação sexual, deficiência, aparência física, raça, idade ou religião ou experiência técnica. Não é tolerado de nenhuma forma qualquer assédio ou ataque ad hominem a membros da comunidade. Os membros que violarem estas regras podem ser expulsos da comunidade, por avaliação do conselho editorial. Se alguém testemunhar ou sentir que foi vítima das atividades descritas acima, deve entrar em contato com o nosso mediador independente [Luis Ferla](mailto:ferla@unifesp.br). Obrigado por nos ajudar a criar um espaço seguro.
+>O _Programming Historian em português_ dedica-se a criar um ambiente acadêmico aberto, no qual os membros da comunidade podem examinar ideias livre e detalhadamente, fazer perguntas, sugestões ou pedir esclarecimentos. Este espaço deve ser livre de assédio para todas as pessoas no projeto, independentemente de gênero, identidade e expressão de gênero, orientação sexual, deficiência, aparência física, raça, idade, religião ou experiência técnica. Não se tolera qualquer forma de assédio ou ataque *ad hominem* a membros da comunidade. Pessoas que violarem essas regras podem ser expulsas da comunidade, mediante avaliação do conselho editorial. Caso alguém testemunhe ou sinta ter sido vítima das atividades descritas acima, deve entrar em contato com nosso mediador independente, [Luis Ferla](mailto:ferla@unifesp.br). Agradecemos por nos ajudar a criar um espaço seguro.
 ```
